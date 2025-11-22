@@ -1,0 +1,29 @@
+# Папка сборки
+build/
+
+# Объектные файлы
+*.o
+*.obj
+
+# Исполняемые файлы
+lab05_demo
+lab05_tests
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Резервные копии
+*~
+*.bak
+
+# Логи компиляции
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
